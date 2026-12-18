@@ -19,6 +19,7 @@ mathematical optimization and machine learning applied to real business problems
 | [dog-breed-identification](https://github.com/ararin7777-gif/dog-breed-identification) | Kaggle 犬種分類。PyTorch 転移学習、バックボーン比較、TTA。Public LB log loss 0.1368 |
 | [wellbore-geology-prediction](https://github.com/ararin7777-gif/wellbore-geology-prediction) | Kaggle 坑井地質予測。ベースライン → typewell GR プロファイル追跡（DP） |
 | [orbit-wars-bot](https://github.com/ararin7777-gif/orbit-wars-bot) | Kaggle シミュレーション対戦。ヒューリスティック版 → torch テンソルの探索プランナー |
+| [olist-sql-analysis](https://github.com/ararin7777-gif/olist-sql-analysis) | ブラジルのEC公開データ(Olist)を PostgreSQL で分析した SQL 10本 |
 
 ## スキル / Skills
 
@@ -30,3 +31,8 @@ mathematical optimization and machine learning applied to real business problems
 - JDLA Deep Learning for ENGINEER (E資格)
 - JDLA Deep Learning for GENERAL (G検定)
 - 基本情報技術者
+
+## リンク / Links
+
+- Zenn(やってみた記事): https://zenn.dev/job
+- X: https://x.com/icDxaxS8PM91982
